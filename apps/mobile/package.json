@@ -1,0 +1,32 @@
+{
+  "name": "@athlete-forge/mobile",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@athlete-forge/shared": "^0.0.0",
+    "expo": "~54.0.32",
+    "expo-blur": "^15.0.8",
+    "expo-camera": "^17.0.10",
+    "expo-file-system": "~19.0.21",
+    "expo-image-picker": "^17.0.10",
+    "expo-linear-gradient": "^15.0.8",
+    "expo-media-library": "^18.2.1",
+    "expo-notifications": "^0.32.16",
+    "expo-sqlite": "~16.0.10",
+    "expo-status-bar": "~3.0.9",
+    "react": "19.1.0",
+    "react-native": "0.81.5"
+  },
+  "private": true,
+  "devDependencies": {
+    "react-dom": "^19.2.1",
+    "react-native-web": "^0.21.2",
+    "typescript": "^5.9.3"
+  }
+}

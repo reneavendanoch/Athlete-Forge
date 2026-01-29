@@ -1,0 +1,50 @@
+{
+  "node": {
+    "60edd6e33fa353277d0426b04c71087755061f0bf4": {
+      "workers": {
+        "app/dashboard/page": {
+          "moduleId": 905907,
+          "async": false,
+          "exportedName": "addEvent",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/dashboard/actions.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/page": "action-browser"
+      },
+      "exportedName": "addEvent",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/dashboard/actions.ts"
+    },
+    "6023b494ff010cad3c41b4b4c99baed8475de07c65": {
+      "workers": {
+        "app/dashboard/page": {
+          "moduleId": 905907,
+          "async": false,
+          "exportedName": "addEarning",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/dashboard/actions.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/page": "action-browser"
+      },
+      "exportedName": "addEarning",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/dashboard/actions.ts"
+    },
+    "00b2de2ca95cb1f25ab44c5048a9b07e20aaf7906e": {
+      "workers": {
+        "app/dashboard/page": {
+          "moduleId": 905907,
+          "async": false,
+          "exportedName": "seedDashboardData",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/dashboard/seed-actions.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/page": "action-browser"
+      },
+      "exportedName": "seedDashboardData",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/dashboard/seed-actions.ts"
+    }
+  },
+  "edge": {}
+}

@@ -1,0 +1,20 @@
+{
+  "node": {
+    "60edd6e33fa353277d0426b04c71087755061f0bf4": {
+      "workers": {
+        "app/dashboard/calendar/page": {
+          "moduleId": 618968,
+          "async": false,
+          "exportedName": "addEvent",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/dashboard/actions.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/calendar/page": "action-browser"
+      },
+      "exportedName": "addEvent",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/dashboard/actions.ts"
+    }
+  },
+  "edge": {}
+}

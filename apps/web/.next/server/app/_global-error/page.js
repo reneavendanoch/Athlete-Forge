@@ -1,0 +1,13 @@
+var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/app/_global-error/page.js")
+R.c("server/chunks/ssr/[root-of-the-server]__a7a3832e._.js")
+R.c("server/chunks/ssr/_gemini_antigravity_playground_athlete-forge_10cc4130._.js")
+R.c("server/chunks/ssr/f871b_next_dist_7ee36e2e._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__d7e46669._.js")
+R.c("server/chunks/ssr/f871b_next_dist_9a87b763._.js")
+R.c("server/chunks/ssr/f871b_next_dist_c5d872af._.js")
+R.c("server/chunks/ssr/f871b_next_dist_356a4084._.js")
+R.c("server/chunks/ssr/f871b_next_dist_compiled_@opentelemetry_api_index_78662ebb.js")
+R.c("server/chunks/ssr/_gemini_antigravity_playground_athlete-forge_apps_web_src_app_78e636c4._.js")
+R.c("server/chunks/ssr/6dfdf_apps_web__next-internal_server_app__global-error_page_actions_a439894b.js")
+R.m(785123)
+module.exports=R.m(785123).exports

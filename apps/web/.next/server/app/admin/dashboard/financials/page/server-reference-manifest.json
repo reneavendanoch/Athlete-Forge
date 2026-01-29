@@ -1,0 +1,20 @@
+{
+  "node": {
+    "0079c421938d4fd4e5bfa85040527e506011684572": {
+      "workers": {
+        "app/admin/dashboard/financials/page": {
+          "moduleId": 211486,
+          "async": false,
+          "exportedName": "getAdminFinancials",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/admin-financials.ts"
+        }
+      },
+      "layer": {
+        "app/admin/dashboard/financials/page": "action-browser"
+      },
+      "exportedName": "getAdminFinancials",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/admin-financials.ts"
+    }
+  },
+  "edge": {}
+}

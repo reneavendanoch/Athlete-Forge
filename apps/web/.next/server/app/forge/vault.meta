@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/forge/layout,_N_T_/forge/vault/layout,_N_T_/forge/vault/page,_N_T_/forge/vault"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/forge/vault/__PAGE__",
+    "/forge/vault",
+    "/forge",
+    "/_index",
+    "/_head"
+  ]
+}

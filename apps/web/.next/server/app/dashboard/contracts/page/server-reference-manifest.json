@@ -1,0 +1,65 @@
+{
+  "node": {
+    "00039f6a5e3bf8e1f08430dc8c8fb2345f52d91fc7": {
+      "workers": {
+        "app/dashboard/contracts/page": {
+          "moduleId": 597655,
+          "async": false,
+          "exportedName": "getContracts",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/contracts.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/contracts/page": "action-browser"
+      },
+      "exportedName": "getContracts",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/contracts.ts"
+    },
+    "40cfa29c971900926f39bd2c97d03be6d0d1ed4b04": {
+      "workers": {
+        "app/dashboard/contracts/page": {
+          "moduleId": 597655,
+          "async": false,
+          "exportedName": "addContract",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/contracts.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/contracts/page": "action-browser"
+      },
+      "exportedName": "addContract",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/contracts.ts"
+    },
+    "40ce85ef70a7f78814d3b83b115d52a9f29bc54dcb": {
+      "workers": {
+        "app/dashboard/contracts/page": {
+          "moduleId": 597655,
+          "async": false,
+          "exportedName": "deleteContract",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/contracts.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/contracts/page": "action-browser"
+      },
+      "exportedName": "deleteContract",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/contracts.ts"
+    },
+    "000da16974b6ea21a0d2e9b8e31f5dc1777a852173": {
+      "workers": {
+        "app/dashboard/contracts/page": {
+          "moduleId": 597655,
+          "async": false,
+          "exportedName": "seedProCareer",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/seed-pro-data.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/contracts/page": "action-browser"
+      },
+      "exportedName": "seedProCareer",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/seed-pro-data.ts"
+    }
+  },
+  "edge": {}
+}

@@ -1,0 +1,20 @@
+{
+  "node": {
+    "706c940510d4559bdca15cb4d9655b73fa08a7e69e": {
+      "workers": {
+        "app/admin/dashboard/users/page": {
+          "moduleId": 14573,
+          "async": false,
+          "exportedName": "inviteAdmin",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/admin-team.ts"
+        }
+      },
+      "layer": {
+        "app/admin/dashboard/users/page": "action-browser"
+      },
+      "exportedName": "inviteAdmin",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/admin-team.ts"
+    }
+  },
+  "edge": {}
+}

@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,694154,e=>{"use strict";e.s([],765729),e.i(765729);var c=e.i(200722),t=(0,c.createServerReference)("40b75aba82187f6368d8acc9bf2c962126bc1c7bee",c.callServer,void 0,c.findSourceMapURL,"getAthleteProfile");e.s(["getAthleteProfile",()=>t],694154)}]);

@@ -1,0 +1,30 @@
+import { SportCategory, SportDiscipline } from "./sport-categories";
+export interface MarketplaceAthlete {
+    id: string;
+    name: string;
+    handle: string;
+    sport: SportDiscipline;
+    category?: SportCategory;
+    position: string;
+    avatar: string;
+    coverImage: string;
+    flag: string;
+    countryCode: string;
+    club?: string;
+    age: number;
+    height: string;
+    weight: string;
+    socialFollowers: string;
+    monthlyViewers: string;
+    verified: boolean;
+    brandSponsor?: string;
+    ranking?: string;
+    gender: 'Male' | 'Female' | 'Other';
+    season: '2024' | '2025';
+    level: 'Pro' | 'Semi-Pro' | 'Amateur' | 'Academy';
+    classification: 'Aerobic Endurance' | 'Anaerobic Power' | 'Maximal Strength' | 'Agility & Reaction' | 'Precision Control';
+    league?: string;
+    tournaments?: string[];
+    tags?: string[];
+}
+export declare const MARKETPLACE_ATHLETES: MarketplaceAthlete[];

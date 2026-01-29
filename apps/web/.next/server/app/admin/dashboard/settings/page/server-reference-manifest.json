@@ -1,0 +1,65 @@
+{
+  "node": {
+    "00f78827bf6a282dd271992f1eaddbeb4ec7b63166": {
+      "workers": {
+        "app/admin/dashboard/settings/page": {
+          "moduleId": 501288,
+          "async": false,
+          "exportedName": "getPlatformSettings",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/admin-settings.ts"
+        }
+      },
+      "layer": {
+        "app/admin/dashboard/settings/page": "action-browser"
+      },
+      "exportedName": "getPlatformSettings",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/admin-settings.ts"
+    },
+    "406924b0f978c7e3acfd05c6f3d540f4161595c595": {
+      "workers": {
+        "app/admin/dashboard/settings/page": {
+          "moduleId": 501288,
+          "async": false,
+          "exportedName": "updatePlatformSettings",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/admin-settings.ts"
+        }
+      },
+      "layer": {
+        "app/admin/dashboard/settings/page": "action-browser"
+      },
+      "exportedName": "updatePlatformSettings",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/admin-settings.ts"
+    },
+    "60486784341563a3c8a50fc1d02edc6aab7003c02e": {
+      "workers": {
+        "app/admin/dashboard/settings/page": {
+          "moduleId": 501288,
+          "async": false,
+          "exportedName": "toggleFeatureFlag",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/admin-settings.ts"
+        }
+      },
+      "layer": {
+        "app/admin/dashboard/settings/page": "action-browser"
+      },
+      "exportedName": "toggleFeatureFlag",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/admin-settings.ts"
+    },
+    "000da16974b6ea21a0d2e9b8e31f5dc1777a852173": {
+      "workers": {
+        "app/admin/dashboard/settings/page": {
+          "moduleId": 501288,
+          "async": false,
+          "exportedName": "seedProCareer",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/seed-pro-data.ts"
+        }
+      },
+      "layer": {
+        "app/admin/dashboard/settings/page": "action-browser"
+      },
+      "exportedName": "seedProCareer",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/seed-pro-data.ts"
+    }
+  },
+  "edge": {}
+}

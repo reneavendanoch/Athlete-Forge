@@ -1,0 +1,65 @@
+{
+  "node": {
+    "001db2f01ff09d89f2d5c88e7fde6de4ccfbf7ebca": {
+      "workers": {
+        "app/dashboard/achievements/page": {
+          "moduleId": 225647,
+          "async": false,
+          "exportedName": "getAchievements",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/achievements.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/achievements/page": "action-browser"
+      },
+      "exportedName": "getAchievements",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/achievements.ts"
+    },
+    "40fb05e041fffa2259a05ead9efd80ffb551a739ed": {
+      "workers": {
+        "app/dashboard/achievements/page": {
+          "moduleId": 225647,
+          "async": false,
+          "exportedName": "createAchievement",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/achievements.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/achievements/page": "action-browser"
+      },
+      "exportedName": "createAchievement",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/achievements.ts"
+    },
+    "60a9b9d3b7a49ba43332076bc80f7162cc7a64067c": {
+      "workers": {
+        "app/dashboard/achievements/page": {
+          "moduleId": 225647,
+          "async": false,
+          "exportedName": "updateAchievement",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/achievements.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/achievements/page": "action-browser"
+      },
+      "exportedName": "updateAchievement",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/achievements.ts"
+    },
+    "40b23ce390c52842503cf62c43565c2d97095d6d24": {
+      "workers": {
+        "app/dashboard/achievements/page": {
+          "moduleId": 225647,
+          "async": false,
+          "exportedName": "deleteAchievement",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/achievements.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/achievements/page": "action-browser"
+      },
+      "exportedName": "deleteAchievement",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/achievements.ts"
+    }
+  },
+  "edge": {}
+}

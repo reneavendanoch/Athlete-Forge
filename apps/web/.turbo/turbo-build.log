@@ -1,0 +1,131 @@
+
+> @athlete-forge/web@0.1.0 build
+> next build
+
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+ ⚠ `eslint` configuration in next.config.ts is no longer supported. See more info here: https://nextjs.org/docs/app/api-reference/cli/next#next-lint-options
+ ⚠ Invalid next.config.ts options detected: 
+ ⚠     Unrecognized key(s) in object: 'eslint'
+ ⚠ See more info here: https://nextjs.org/docs/messages/invalid-next-config
+ ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /Users/user/package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * /Users/user/.gemini/antigravity/playground/athlete-forge/package-lock.json
+
+   ▲ Next.js 16.0.8 (Turbopack)
+   - Environments: .env.local
+
+ ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+   Creating an optimized production build ...
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+ ✓ Compiled successfully in 56s
+   Skipping validation of types
+   Collecting page data using 3 workers ...
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+   Generating static pages using 3 workers (0/48) ...
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+   Generating static pages using 3 workers (12/48) 
+   Generating static pages using 3 workers (24/48) 
+The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+   Generating static pages using 3 workers (36/48) 
+Error fetching targets: Error: Dynamic server usage: Route /scout/dashboard/targets couldn't be rendered statically because it used `cookies`. See more info here: https://nextjs.org/docs/messages/dynamic-server-error
+    at x (.next/server/chunks/ssr/f871b_next_691e23da._.js:1:11801)
+    at n (.next/server/chunks/ssr/f871b_next_691e23da._.js:4:6768)
+    at cz (.next/server/chunks/ssr/_gemini_antigravity_playground_athlete-forge_cbca4d1a._.js:55:4986)
+    at h (.next/server/chunks/ssr/_gemini_antigravity_playground_athlete-forge_eb5b4d38._.js:9:3040)
+    at e (.next/server/chunks/ssr/[root-of-the-server]__565bfc6e._.js:1:1619)
+    at stringify (<anonymous>) {
+  description: "Route /scout/dashboard/targets couldn't be rendered statically because it used `cookies`. See more info here: https://nextjs.org/docs/messages/dynamic-server-error",
+  digest: 'DYNAMIC_SERVER_USAGE'
+}
+The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+ ✓ Generating static pages using 3 workers (48/48) in 7.1s
+   Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /admin/dashboard
+├ ○ /admin/dashboard/ads
+├ ○ /admin/dashboard/financials
+├ ○ /admin/dashboard/income
+├ ○ /admin/dashboard/ops
+├ ○ /admin/dashboard/reports
+├ ○ /admin/dashboard/settings
+├ ○ /admin/dashboard/system
+├ ○ /admin/dashboard/transactions
+├ ○ /admin/dashboard/users
+├ ƒ /api/inbox
+├ ƒ /api/inquiry
+├ ƒ /api/scout
+├ ƒ /api/stream/key
+├ ƒ /api/stripe/checkout
+├ ƒ /api/stripe/webhook
+├ ƒ /api/test-db
+├ ƒ /athlete/[username]
+├ ƒ /auth/callback
+├ ○ /auth/signin
+├ ƒ /club/[id]
+├ ○ /club/dashboard
+├ ○ /clubs
+├ ƒ /dashboard
+├ ƒ /dashboard/achievements
+├ ƒ /dashboard/analytics
+├ ƒ /dashboard/calendar
+├ ƒ /dashboard/collaborations
+├ ƒ /dashboard/contracts
+├ ƒ /dashboard/finances
+├ ƒ /dashboard/live-pulse
+├ ƒ /dashboard/messages
+├ ƒ /dashboard/notifications
+├ ƒ /dashboard/rankings
+├ ƒ /dashboard/scouts
+├ ƒ /dashboard/settings
+├ ƒ /dashboard/shop
+├ ƒ /dashboard/staff
+├ ƒ /dashboard/subscriptions
+├ ƒ /dashboard/training
+├ ○ /events
+├ ○ /fan/dashboard
+├ ○ /fans
+├ ƒ /federation/[slug]
+├ ○ /forge
+├ ○ /forge/content
+├ ○ /forge/finance
+├ ○ /forge/profile
+├ ○ /forge/vault
+├ ○ /inbox
+├ ƒ /kit/[username]
+├ ○ /login
+├ ○ /media
+├ ○ /pricing
+├ ○ /scout
+├ ○ /scout/dashboard
+├ ○ /scout/dashboard/messages
+├ ○ /scout/dashboard/portfolio
+├ ○ /scout/dashboard/settings
+├ ○ /scout/dashboard/talent
+├ ƒ /scout/dashboard/targets
+├ ○ /scout/portfolio
+├ ○ /scouts
+├ ○ /shop
+├ ○ /signup
+└ ƒ /sport/[slug]
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

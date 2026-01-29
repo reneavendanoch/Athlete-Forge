@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/scout/layout,_N_T_/scout/dashboard/layout,_N_T_/scout/dashboard/settings/layout,_N_T_/scout/dashboard/settings/page,_N_T_/scout/dashboard/settings"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/scout/dashboard/settings/__PAGE__",
+    "/scout/dashboard/settings",
+    "/scout/dashboard",
+    "/scout",
+    "/_index",
+    "/_head"
+  ]
+}

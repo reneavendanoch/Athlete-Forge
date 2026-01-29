@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/scout/layout,_N_T_/scout/portfolio/layout,_N_T_/scout/portfolio/page,_N_T_/scout/portfolio"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/scout/portfolio/__PAGE__",
+    "/scout/portfolio",
+    "/scout",
+    "/_index",
+    "/_head"
+  ]
+}

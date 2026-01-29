@@ -1,0 +1,3 @@
+module.exports=[188903,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(723843);a.n(d("[project]/.gemini/antigravity/playground/athlete-forge/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},602783,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(723843);a.n(d("[project]/.gemini/antigravity/playground/athlete-forge/node_modules/next/dist/client/components/builtin/global-error.js"))},573647,a=>{"use strict";a.i(188903);var b=a.i(602783);a.n(b)}];
+
+//# sourceMappingURL=f871b_next_dist_client_components_builtin_global-error_6add84f9.js.map

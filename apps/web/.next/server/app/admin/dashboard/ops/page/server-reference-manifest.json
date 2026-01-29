@@ -1,0 +1,35 @@
+{
+  "node": {
+    "40c3d883f610d7928642b3c0b251245bc28921579e": {
+      "workers": {
+        "app/admin/dashboard/ops/page": {
+          "moduleId": 894156,
+          "async": false,
+          "exportedName": "getOpsQueue",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/admin-ops.ts"
+        }
+      },
+      "layer": {
+        "app/admin/dashboard/ops/page": "action-browser"
+      },
+      "exportedName": "getOpsQueue",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/admin-ops.ts"
+    },
+    "709e73b78c1bc261514f95a0b534a8f34145648338": {
+      "workers": {
+        "app/admin/dashboard/ops/page": {
+          "moduleId": 894156,
+          "async": false,
+          "exportedName": "reviewOpsItem",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/admin-ops.ts"
+        }
+      },
+      "layer": {
+        "app/admin/dashboard/ops/page": "action-browser"
+      },
+      "exportedName": "reviewOpsItem",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/admin-ops.ts"
+    }
+  },
+  "edge": {}
+}

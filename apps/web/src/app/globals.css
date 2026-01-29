@@ -1,0 +1,90 @@
+@import "tailwindcss";
+@plugin "tailwindcss-animate";
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-radius: var(--radius);
+}
+
+:root {
+  /* Premium Light Theme - Energetic & Welcoming */
+  --background: oklch(0.99 0.005 280);
+  /* Slight cool tint white */
+  --foreground: oklch(0.13 0.02 280);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.13 0.02 280);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.13 0.02 280);
+  --primary: oklch(0.45 0.24 280);
+  /* Royal Indigo - Bold & "Own the Spot" */
+  --primary-foreground: oklch(0.98 0 0);
+  --secondary: oklch(0.95 0.05 85);
+  /* Warm Gold Tint */
+  --secondary-foreground: oklch(0.35 0.1 85);
+  --muted: oklch(0.96 0.01 280);
+  --muted-foreground: oklch(0.5 0.05 280);
+  --accent: oklch(0.95 0.05 280);
+  --accent-foreground: oklch(0.45 0.24 280);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.985 0 0);
+  --border: oklch(0.92 0.01 280);
+  --input: oklch(0.92 0.01 280);
+  --ring: oklch(0.45 0.24 280);
+  --radius: 0.75rem;
+  /* Softer, friendlier radius */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Premium Dark Theme - Spotlight Effect */
+    --background: oklch(0.12 0.03 280);
+    /* Rich Deep Indigo-Grey */
+    --foreground: oklch(0.98 0.01 280);
+    --card: oklch(0.16 0.03 280);
+    --card-foreground: oklch(0.98 0.01 280);
+    --popover: oklch(0.16 0.03 280);
+    --popover-foreground: oklch(0.98 0.01 280);
+    --primary: oklch(0.6 0.2 280);
+    /* Vibrant Violet/Indigo Spotlight */
+    --primary-foreground: oklch(0.1 0.03 280);
+    --secondary: oklch(0.25 0.05 280);
+    --secondary-foreground: oklch(0.98 0.01 280);
+    --muted: oklch(0.2 0.03 280);
+    --muted-foreground: oklch(0.7 0.05 280);
+    --accent: oklch(0.25 0.05 280);
+    --accent-foreground: oklch(0.98 0.01 280);
+    --destructive: oklch(0.396 0.141 25.723);
+    --destructive-foreground: oklch(0.985 0 0);
+    --border: oklch(0.25 0.03 280);
+    --input: oklch(0.25 0.03 280);
+    --ring: oklch(0.6 0.2 280);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}

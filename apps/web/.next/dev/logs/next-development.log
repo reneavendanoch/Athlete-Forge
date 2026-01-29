@@ -1,0 +1,127 @@
+[00:00:04.896] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[00:00:05.437] Server  LOG      ✓ Ready in 4.3s
+[00:00:26.358] Server  LOG      ○ Compiling /login ...
+[00:00:44.569] Server  LOG     getAdminFinancials: DEBUG - Active Contracts: 0 []
+[00:00:44.570] Server  LOG     getAdminFinancials: DEBUG - Total Base: 50000, Contracts Value: 0
+[00:00:44.570] Server  LOG     getAdminFinancials: DEBUG - Contract Streams: []
+[00:00:44.571] Server  LOG     getAdminFinancials: DEBUG - Final Streams: [{...},{...}]
+[00:01:29.811] Server  LOG      ○ Compiling /athlete/[username] ...
+[00:01:49.310] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:01:49.310] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:01:49.310] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:01:49.310] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:01:49.310] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:01:49.310] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:01:49.310] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:01:49.310] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:02:59.697] Server  LOG      ○ Compiling /fan/dashboard ...
+[00:07:18.475] Server  LOG      ✓ Compiled in 3.6s
+[00:07:18.625] Browser ERROR   ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx:272:10
+Parsing ecmascript source code failed
+  270 |             </div>
+  271 |         </div>
+> 272 |         </div >
+      |          ^^^^^^
+  273 |     );
+  274 | }
+  275 |
+
+Unterminated regexp literal
+
+Import traces:
+  Client Component Browser:
+    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Client Component Browser]
+    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Client Component SSR]
+    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Server Component]
+[00:07:21.031] Browser ERROR   ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx:272:10
+Parsing ecmascript source code failed
+  270 |             </div>
+  271 |         </div>
+> 272 |         </div >
+      |          ^^^^^^
+  273 |     );
+  274 | }
+  275 |
+
+Unterminated regexp literal
+
+Import traces:
+  Client Component Browser:
+    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Client Component Browser]
+    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Client Component SSR]
+    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Server Component]
+[00:07:25.732] Browser ERROR   ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx:272:10
+Parsing ecmascript source code failed
+  270 |             </div>
+  271 |         </div>
+> 272 |         </div >
+      |          ^^^^^^
+  273 |     );
+  274 | }
+  275 |
+
+Unterminated regexp literal
+
+Import traces:
+  Client Component Browser:
+    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Client Component Browser]
+    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Client Component SSR]
+    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Server Component]
+[00:07:26.014] Browser ERROR   ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx:272:10
+Parsing ecmascript source code failed
+  270 |             </div>
+  271 |         </div>
+> 272 |         </div >
+      |          ^^^^^^
+  273 |     );
+  274 | }
+  275 |
+
+Unterminated regexp literal
+
+Import traces:
+  Client Component Browser:
+    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Client Component Browser]
+    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Client Component SSR]
+    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Server Component]
+[00:09:10.049] Server  LOG      ✓ Compiled in 1115ms
+[00:10:38.876] Server  LOG      ✓ Compiled in 1070ms
+[00:10:53.067] Server  LOG      ✓ Compiled in 306ms
+[00:10:56.858] Server  LOG      ✓ Compiled in 444ms
+[00:12:08.749] Browser ERROR   Dev Login Failed: {"__isAuthError":true,"code":"email_not_confirmed","name":"AuthApiError","status":400}

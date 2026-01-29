@@ -1,0 +1,20 @@
+{
+  "node": {
+    "6023b494ff010cad3c41b4b4c99baed8475de07c65": {
+      "workers": {
+        "app/dashboard/finances/page": {
+          "moduleId": 199601,
+          "async": false,
+          "exportedName": "addEarning",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/dashboard/actions.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/finances/page": "action-browser"
+      },
+      "exportedName": "addEarning",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/dashboard/actions.ts"
+    }
+  },
+  "edge": {}
+}

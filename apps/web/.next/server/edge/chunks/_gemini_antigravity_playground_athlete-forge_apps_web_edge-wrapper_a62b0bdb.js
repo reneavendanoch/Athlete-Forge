@@ -1,0 +1,3 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["chunks/_gemini_antigravity_playground_athlete-forge_apps_web_edge-wrapper_a62b0bdb.js",621131,(e,t,n)=>{self._ENTRIES||={};let r=Promise.resolve().then(()=>e.i(881859));r.catch(()=>{}),self._ENTRIES.middleware_middleware=new Proxy(r,{get(e,t){if("then"===t)return(t,n)=>e.then(t,n);let n=(...n)=>e.then(e=>(0,e[t])(...n));return n.then=(n,r)=>e.then(e=>e[t]).then(n,r),n}})}]);
+
+//# sourceMappingURL=_gemini_antigravity_playground_athlete-forge_apps_web_edge-wrapper_a62b0bdb.js.map

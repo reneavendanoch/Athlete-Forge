@@ -1,0 +1,3 @@
+module.exports=[191776,a=>{"use strict";var b=a.i(774937);function c(){return(0,b.jsx)("div",{className:"flex h-screen w-full items-center justify-center bg-background",children:(0,b.jsxs)("div",{className:"flex flex-col items-center gap-4",children:[(0,b.jsx)("div",{className:"h-12 w-12 animate-spin rounded-full border-4 border-indigo-600 border-t-transparent"}),(0,b.jsx)("p",{className:"text-sm font-bold text-muted-foreground animate-pulse",children:"Accessing Command Center..."})]})})}a.s(["default",()=>c])}];
+
+//# sourceMappingURL=2078d_playground_athlete-forge_apps_web_src_app_scout_dashboard_loading_tsx_3cb14534._.js.map

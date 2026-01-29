@@ -1,0 +1,50 @@
+{
+  "node": {
+    "6064a6299612f8991ca222dc0f366a5b8ae544654b": {
+      "workers": {
+        "app/dashboard/notifications/page": {
+          "moduleId": 499812,
+          "async": false,
+          "exportedName": "getNotifications",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/notifications.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/notifications/page": "action-browser"
+      },
+      "exportedName": "getNotifications",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/notifications.ts"
+    },
+    "005191eb7d137e90e16802c71586faca82248ccd52": {
+      "workers": {
+        "app/dashboard/notifications/page": {
+          "moduleId": 499812,
+          "async": false,
+          "exportedName": "markAllNotificationsRead",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/notifications.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/notifications/page": "action-browser"
+      },
+      "exportedName": "markAllNotificationsRead",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/notifications.ts"
+    },
+    "404a9ec80fac00a8ef647edc29549245790aba2927": {
+      "workers": {
+        "app/dashboard/notifications/page": {
+          "moduleId": 499812,
+          "async": false,
+          "exportedName": "markNotificationRead",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/notifications.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/notifications/page": "action-browser"
+      },
+      "exportedName": "markNotificationRead",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/notifications.ts"
+    }
+  },
+  "edge": {}
+}
