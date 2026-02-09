@@ -1,0 +1,20 @@
+{
+  "node": {
+    "40344d036bd6b947b2c51c03f3e07d38702669fe5a": {
+      "workers": {
+        "app/signup/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/signup/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "signup",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/actions.ts"
+        }
+      },
+      "layer": {
+        "app/signup/page": "action-browser"
+      },
+      "exportedName": "signup",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/actions.ts"
+    }
+  },
+  "edge": {}
+}

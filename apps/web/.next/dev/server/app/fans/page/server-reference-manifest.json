@@ -1,0 +1,35 @@
+{
+  "node": {
+    "0054169675ec80de04de96a01e2930aee0ef6ee806": {
+      "workers": {
+        "app/fans/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/fans/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/features/fan/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getViralFeed",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/features/fan/actions.ts"
+        }
+      },
+      "layer": {
+        "app/fans/page": "action-browser"
+      },
+      "exportedName": "getViralFeed",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/features/fan/actions.ts"
+    },
+    "00f21ade58a17be18075cf26d0660316f006c67997": {
+      "workers": {
+        "app/fans/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/fans/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/features/fan/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getActiveStories",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/features/fan/actions.ts"
+        }
+      },
+      "layer": {
+        "app/fans/page": "action-browser"
+      },
+      "exportedName": "getActiveStories",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/features/fan/actions.ts"
+    }
+  },
+  "edge": {}
+}

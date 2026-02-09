@@ -85,7 +85,8 @@ export default function LoginPage() {
 
             router.refresh();
             if (roleType === 'athlete') router.push('/dashboard');
-            if (roleType === 'club' || roleType === 'scout') router.push('/scout/dashboard');
+            if (roleType === 'club') router.push('/club/dashboard');
+            if (roleType === 'scout') router.push('/scout/dashboard');
 
         } catch (e) {
             console.error(e);

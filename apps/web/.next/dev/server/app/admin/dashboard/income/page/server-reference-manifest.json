@@ -1,0 +1,20 @@
+{
+  "node": {
+    "00cf4b0d9a30e21741241eb82349c8f125de7c7112": {
+      "workers": {
+        "app/admin/dashboard/income/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/admin/dashboard/income/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/admin-financials.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getAdminFinancials",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/admin-financials.ts"
+        }
+      },
+      "layer": {
+        "app/admin/dashboard/income/page": "action-browser"
+      },
+      "exportedName": "getAdminFinancials",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/admin-financials.ts"
+    }
+  },
+  "edge": {}
+}

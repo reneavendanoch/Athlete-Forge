@@ -1111,7 +1111,8 @@ function DevToolbar() {
                                     "athlete",
                                     "scout",
                                     "club",
-                                    "fan"
+                                    "fan",
+                                    "admin"
                                 ].map((role)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                         onClick: ()=>login(role, user?.tier || 'free'),
                                         className: `text-[10px] px-2 py-1 rounded border transition-colors ${user?.role === role ? 'bg-primary text-primary-foreground border-primary' : 'bg-background hover:bg-muted'}`,
@@ -1168,6 +1169,31 @@ function DevToolbar() {
                         lineNumber: 51,
                         columnNumber: 17
                     }, this),
+                    user?.role === 'admin' && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "pt-2",
+                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            href: "/admin/dashboard",
+                            className: "flex items-center justify-center w-full bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold py-2 rounded-md transition-colors",
+                            children: [
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$settings$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Settings$3e$__["Settings"], {
+                                    className: "w-3 h-3 mr-2"
+                                }, void 0, false, {
+                                    fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/components/dev-toolbar.tsx",
+                                    lineNumber: 72,
+                                    columnNumber: 29
+                                }, this),
+                                "Open Admin Dashboard"
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/components/dev-toolbar.tsx",
+                            lineNumber: 68,
+                            columnNumber: 25
+                        }, this)
+                    }, void 0, false, {
+                        fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/components/dev-toolbar.tsx",
+                        lineNumber: 67,
+                        columnNumber: 21
+                    }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "pt-2 border-t border-border mt-2",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1179,7 +1205,7 @@ function DevToolbar() {
                                     children: user?.role
                                 }, void 0, false, {
                                     fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/components/dev-toolbar.tsx",
-                                    lineNumber: 68,
+                                    lineNumber: 80,
                                     columnNumber: 34
                                 }, this),
                                 " • ",
@@ -1188,18 +1214,18 @@ function DevToolbar() {
                                     children: user?.tier
                                 }, void 0, false, {
                                     fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/components/dev-toolbar.tsx",
-                                    lineNumber: 68,
+                                    lineNumber: 80,
                                     columnNumber: 100
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/components/dev-toolbar.tsx",
-                            lineNumber: 67,
+                            lineNumber: 79,
                             columnNumber: 21
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/components/dev-toolbar.tsx",
-                        lineNumber: 66,
+                        lineNumber: 78,
                         columnNumber: 17
                     }, this)
                 ]

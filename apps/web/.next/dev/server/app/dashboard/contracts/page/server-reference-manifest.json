@@ -1,0 +1,65 @@
+{
+  "node": {
+    "0021404968991371cf6c73b76786b94f2e3160df8d": {
+      "workers": {
+        "app/dashboard/contracts/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/dashboard/contracts/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/contracts.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/seed-pro-data.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getContracts",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/contracts.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/contracts/page": "action-browser"
+      },
+      "exportedName": "getContracts",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/contracts.ts"
+    },
+    "401148ec2a61c5fc33fa203c4fee3ab5c338d06a41": {
+      "workers": {
+        "app/dashboard/contracts/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/dashboard/contracts/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/contracts.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/seed-pro-data.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "addContract",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/contracts.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/contracts/page": "action-browser"
+      },
+      "exportedName": "addContract",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/contracts.ts"
+    },
+    "40e87ce5bdd42ec4502885ac7c0935dae86a7b46b1": {
+      "workers": {
+        "app/dashboard/contracts/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/dashboard/contracts/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/contracts.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/seed-pro-data.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "deleteContract",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/contracts.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/contracts/page": "action-browser"
+      },
+      "exportedName": "deleteContract",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/contracts.ts"
+    },
+    "0002435bd165932c2f2fe4681d8bd6c35b37d00744": {
+      "workers": {
+        "app/dashboard/contracts/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/dashboard/contracts/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/contracts.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/seed-pro-data.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "seedProCareer",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/seed-pro-data.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/contracts/page": "action-browser"
+      },
+      "exportedName": "seedProCareer",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/seed-pro-data.ts"
+    }
+  },
+  "edge": {}
+}

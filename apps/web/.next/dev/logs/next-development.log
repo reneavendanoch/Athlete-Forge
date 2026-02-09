@@ -1,127 +1,258 @@
-[00:00:04.896] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
-[00:00:05.437] Server  LOG      ✓ Ready in 4.3s
-[00:00:26.358] Server  LOG      ○ Compiling /login ...
-[00:00:44.569] Server  LOG     getAdminFinancials: DEBUG - Active Contracts: 0 []
-[00:00:44.570] Server  LOG     getAdminFinancials: DEBUG - Total Base: 50000, Contracts Value: 0
-[00:00:44.570] Server  LOG     getAdminFinancials: DEBUG - Contract Streams: []
-[00:00:44.571] Server  LOG     getAdminFinancials: DEBUG - Final Streams: [{...},{...}]
-[00:01:29.811] Server  LOG      ○ Compiling /athlete/[username] ...
-[00:01:49.310] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+[00:00:07.030] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[00:00:07.717] Server  LOG      ✓ Ready in 5.4s
+[00:00:18.073] Server  LOG      ○ Compiling / ...
+[00:04:53.058] Server  LOG      ○ Compiling /athlete/[username] ...
+[00:05:16.784] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
        please check the style of container, or the props width(100%) and height(100%),
        or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
        height and width.
-[00:01:49.310] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+[00:05:16.784] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
        please check the style of container, or the props width(100%) and height(100%),
        or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
        height and width.
-[00:01:49.310] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+[00:05:16.784] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
        please check the style of container, or the props width(100%) and height(100%),
        or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
        height and width.
-[00:01:49.310] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+[00:05:16.784] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
        please check the style of container, or the props width(100%) and height(100%),
        or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
        height and width.
-[00:01:49.310] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+[00:05:16.784] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
        please check the style of container, or the props width(100%) and height(100%),
        or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
        height and width.
-[00:01:49.310] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+[00:05:16.784] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
        please check the style of container, or the props width(100%) and height(100%),
        or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
        height and width.
-[00:01:49.310] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+[00:05:16.784] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
        please check the style of container, or the props width(100%) and height(100%),
        or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
        height and width.
-[00:01:49.310] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+[00:05:16.784] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
        please check the style of container, or the props width(100%) and height(100%),
        or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
        height and width.
-[00:02:59.697] Server  LOG      ○ Compiling /fan/dashboard ...
-[00:07:18.475] Server  LOG      ✓ Compiled in 3.6s
-[00:07:18.625] Browser ERROR   ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx:272:10
-Parsing ecmascript source code failed
-  270 |             </div>
-  271 |         </div>
-> 272 |         </div >
-      |          ^^^^^^
-  273 |     );
-  274 | }
-  275 |
-
-Unterminated regexp literal
-
-Import traces:
-  Client Component Browser:
-    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Client Component Browser]
-    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Client Component SSR]
-    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Server Component]
-[00:07:21.031] Browser ERROR   ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx:272:10
-Parsing ecmascript source code failed
-  270 |             </div>
-  271 |         </div>
-> 272 |         </div >
-      |          ^^^^^^
-  273 |     );
-  274 | }
-  275 |
-
-Unterminated regexp literal
-
-Import traces:
-  Client Component Browser:
-    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Client Component Browser]
-    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Client Component SSR]
-    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Server Component]
-[00:07:25.732] Browser ERROR   ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx:272:10
-Parsing ecmascript source code failed
-  270 |             </div>
-  271 |         </div>
-> 272 |         </div >
-      |          ^^^^^^
-  273 |     );
-  274 | }
-  275 |
-
-Unterminated regexp literal
-
-Import traces:
-  Client Component Browser:
-    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Client Component Browser]
-    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Client Component SSR]
-    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Server Component]
-[00:07:26.014] Browser ERROR   ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx:272:10
-Parsing ecmascript source code failed
-  270 |             </div>
-  271 |         </div>
-> 272 |         </div >
-      |          ^^^^^^
-  273 |     );
-  274 | }
-  275 |
-
-Unterminated regexp literal
-
-Import traces:
-  Client Component Browser:
-    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Client Component Browser]
-    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Client Component SSR]
-    ./.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx [Server Component]
-[00:09:10.049] Server  LOG      ✓ Compiled in 1115ms
-[00:10:38.876] Server  LOG      ✓ Compiled in 1070ms
-[00:10:53.067] Server  LOG      ✓ Compiled in 306ms
-[00:10:56.858] Server  LOG      ✓ Compiled in 444ms
-[00:12:08.749] Browser ERROR   Dev Login Failed: {"__isAuthError":true,"code":"email_not_confirmed","name":"AuthApiError","status":400}
+[00:05:16.919] Server  ERROR   Tiers fetch error: {}
+[00:05:18.380] Server  ERROR   Tiers fetch error: {}
+[00:06:49.719] Server  ERROR   Tiers fetch error: {}
+[00:06:50.759] Server  ERROR   Tiers fetch error: {}
+[00:10:57.501] Browser ERROR   unhandledRejection: AbortError: The operation was aborted.
+[00:11:45.856] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:45.856] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:45.856] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:45.856] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:45.856] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:45.856] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:45.856] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:45.856] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:47.985] Server  ERROR   Tiers fetch error: {}
+[00:11:48.290] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:48.290] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:48.290] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:48.291] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:48.291] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:48.291] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:48.291] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:48.291] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:50.047] Server  ERROR   Tiers fetch error: {}
+[00:12:07.915] Server  LOG      ○ Compiling /dashboard ...
+[00:12:12.668] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:12:12.668] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:14:13.780] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:14:13.781] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:14:19.697] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:14:19.697] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:14:30.852] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:14:30.852] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:15:22.445] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:15:22.445] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:15:22.445] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:15:22.445] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:15:28.077] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:15:28.077] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:15:29.096] Browser LOG     ContractsModule: Requesting contracts...
+[00:15:29.096] Browser LOG     ContractsModule: Requesting contracts...
+[00:15:33.371] Server  LOG     getContracts: Fetching for user "6c2c0aee-e3a1-43a2-80cb-dfe278ddb113"
+[00:15:33.617] Server  LOG     getContracts: Found records: 0
+[00:15:33.727] Browser LOG     ContractsModule: Received: []
+[00:15:36.547] Server  ERROR   Tiers fetch error: {}
+[00:15:37.255] Server  LOG     getContracts: Fetching for user "6c2c0aee-e3a1-43a2-80cb-dfe278ddb113"
+[00:15:37.489] Server  LOG     getContracts: Found records: 0
+[00:15:37.611] Browser LOG     ContractsModule: Received: []
+[00:15:40.275] Server  ERROR   Tiers fetch error: {}
+[00:19:30.622] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:19:30.622] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:19:30.622] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:19:30.622] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:19:30.622] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:19:30.622] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:19:30.622] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:19:30.622] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:19:30.743] Server  ERROR   Tiers fetch error: {}
+[00:19:31.862] Server  ERROR   Tiers fetch error: {}
+[00:19:41.993] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:19:41.993] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:19:41.993] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:19:41.993] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:19:44.765] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:19:44.765] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:19:47.637] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:19:47.637] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:20:31.617] Server  LOG      ○ Compiling /scout/dashboard/talent ...
+[00:21:11.347] Server  LOG     [Mock] Persisting target via cookie for athlete: 36
+[00:21:24.571] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:21:24.571] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:22:06.322] Server  ERROR    ⨯ ReferenceError: MOCK_STORIES is not defined
+[00:22:06.495] Browser ERROR   Failed to load fan hub data {"digest":"3628350452","environmentName":"Server","name":"ReferenceError"}
+[00:22:08.376] Server  ERROR    ⨯ ReferenceError: MOCK_STORIES is not defined
+[00:22:08.504] Browser ERROR   Failed to load fan hub data {"digest":"3628350452","environmentName":"Server","name":"ReferenceError"}
+[00:23:38.748] Server  LOG      ○ Compiling /pricing ...
+[00:40:00.530] Browser LOG     GlobalContext: Setting region to: Chile
+[00:40:00.540] Browser LOG     GlobalContext: Updated settings -> {"curr":"CLP","lang":"es"}
+[48:07:18.001] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold

@@ -36,7 +36,7 @@ export function DevToolbar() {
                 <div>
                     <label className="text-xs text-muted-foreground font-medium mb-1.5 block">Role</label>
                     <div className="flex flex-wrap gap-2">
-                        {(["athlete", "scout", "club", "fan"] as UserRole[]).map(role => (
+                        {(["athlete", "scout", "club", "fan", "admin"] as UserRole[]).map(role => (
                             <button
                                 key={role}
                                 onClick={() => login(role, user?.tier || 'free')}
@@ -62,6 +62,18 @@ export function DevToolbar() {
                         ))}
                     </div>
                 </div>
+
+                {user?.role === 'admin' && (
+                    <div className="pt-2">
+                        <a
+                            href="/admin/dashboard"
+                            className="flex items-center justify-center w-full bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold py-2 rounded-md transition-colors"
+                        >
+                            <Settings className="w-3 h-3 mr-2" />
+                            Open Admin Dashboard
+                        </a>
+                    </div>
+                )}
 
                 <div className="pt-2 border-t border-border mt-2">
                     <div className="text-xs text-muted-foreground">

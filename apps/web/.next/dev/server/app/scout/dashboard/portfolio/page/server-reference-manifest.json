@@ -1,0 +1,80 @@
+{
+  "node": {
+    "004316da860337bbd63d228b0de4f973643278ffad": {
+      "workers": {
+        "app/scout/dashboard/portfolio/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/scout/dashboard/portfolio/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/scout-portfolio.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getRevenueHistory",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/scout-portfolio.ts"
+        }
+      },
+      "layer": {
+        "app/scout/dashboard/portfolio/page": "rsc"
+      },
+      "exportedName": "getRevenueHistory",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/scout-portfolio.ts"
+    },
+    "005b41537b95e351f301c53a421fb1fc861543a1a6": {
+      "workers": {
+        "app/scout/dashboard/portfolio/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/scout/dashboard/portfolio/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/scout-portfolio.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getPortfolioStats",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/scout-portfolio.ts"
+        }
+      },
+      "layer": {
+        "app/scout/dashboard/portfolio/page": "rsc"
+      },
+      "exportedName": "getPortfolioStats",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/scout-portfolio.ts"
+    },
+    "0076c714e734d935dde847ccbb88100d5951d98b7a": {
+      "workers": {
+        "app/scout/dashboard/portfolio/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/scout/dashboard/portfolio/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/scout-portfolio.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getPortfolioPositions",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/scout-portfolio.ts"
+        }
+      },
+      "layer": {
+        "app/scout/dashboard/portfolio/page": "rsc"
+      },
+      "exportedName": "getPortfolioPositions",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/scout-portfolio.ts"
+    },
+    "00e379b4efa3f3a067ee0b69cf9af45cb948ac294f": {
+      "workers": {
+        "app/scout/dashboard/portfolio/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/scout/dashboard/portfolio/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/scout-portfolio.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getContractDistribution",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/scout-portfolio.ts"
+        }
+      },
+      "layer": {
+        "app/scout/dashboard/portfolio/page": "rsc"
+      },
+      "exportedName": "getContractDistribution",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/scout-portfolio.ts"
+    },
+    "00e3920e2ac647a39f0a11ce52a97980cb92a70d3a": {
+      "workers": {
+        "app/scout/dashboard/portfolio/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/scout/dashboard/portfolio/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/scout-portfolio.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getMarketOverview",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/scout-portfolio.ts"
+        }
+      },
+      "layer": {
+        "app/scout/dashboard/portfolio/page": "rsc"
+      },
+      "exportedName": "getMarketOverview",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/scout-portfolio.ts"
+    }
+  },
+  "edge": {}
+}

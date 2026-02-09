@@ -1,0 +1,95 @@
+{
+  "node": {
+    "00b86c881ff1fa5c549faee9212786dc021e4681db": {
+      "workers": {
+        "app/scout/dashboard/targets/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/scout/dashboard/targets/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/actions/scout.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getScoutTargets",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/actions/scout.ts"
+        }
+      },
+      "layer": {
+        "app/scout/dashboard/targets/page": "rsc"
+      },
+      "exportedName": "getScoutTargets",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/actions/scout.ts"
+    },
+    "400b11e039a0c5fe7eaf0c4d6693d224ccea894ce2": {
+      "workers": {
+        "app/scout/dashboard/targets/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/scout/dashboard/targets/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/actions/scout.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "connectAndMessage",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/actions/scout.ts"
+        }
+      },
+      "layer": {
+        "app/scout/dashboard/targets/page": "rsc"
+      },
+      "exportedName": "connectAndMessage",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/actions/scout.ts"
+    },
+    "40c5825e1ba9f2d046e9016e61a50fec0cb555786b": {
+      "workers": {
+        "app/scout/dashboard/targets/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/scout/dashboard/targets/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/actions/scout.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "searchAthletes",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/actions/scout.ts"
+        }
+      },
+      "layer": {
+        "app/scout/dashboard/targets/page": "rsc"
+      },
+      "exportedName": "searchAthletes",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/actions/scout.ts"
+    },
+    "40fb6a8a6888b6f3710af9fee62fab13b9afeb635c": {
+      "workers": {
+        "app/scout/dashboard/targets/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/scout/dashboard/targets/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/actions/scout.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "removeTarget",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/actions/scout.ts"
+        }
+      },
+      "layer": {
+        "app/scout/dashboard/targets/page": "action-browser"
+      },
+      "exportedName": "removeTarget",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/actions/scout.ts"
+    },
+    "6023de3291edd58931513b7dbe800a2bba93e9e9d9": {
+      "workers": {
+        "app/scout/dashboard/targets/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/scout/dashboard/targets/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/actions/scout.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "addToTargets",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/actions/scout.ts"
+        }
+      },
+      "layer": {
+        "app/scout/dashboard/targets/page": "rsc"
+      },
+      "exportedName": "addToTargets",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/actions/scout.ts"
+    },
+    "60e699f99376ca0fe1dc0484989518f11a928d0736": {
+      "workers": {
+        "app/scout/dashboard/targets/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/scout/dashboard/targets/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/actions/scout.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "updateTargetStatus",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/actions/scout.ts"
+        }
+      },
+      "layer": {
+        "app/scout/dashboard/targets/page": "action-browser"
+      },
+      "exportedName": "updateTargetStatus",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/actions/scout.ts"
+    }
+  },
+  "edge": {}
+}

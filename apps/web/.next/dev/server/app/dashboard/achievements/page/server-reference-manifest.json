@@ -1,0 +1,65 @@
+{
+  "node": {
+    "00ff32cef4a1b29085a86279adc1c450b86af5fdb3": {
+      "workers": {
+        "app/dashboard/achievements/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/dashboard/achievements/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/achievements.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getAchievements",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/achievements.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/achievements/page": "action-browser"
+      },
+      "exportedName": "getAchievements",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/achievements.ts"
+    },
+    "40fb7b6f29f3aae712bb7539ca76ecc416603b6b3a": {
+      "workers": {
+        "app/dashboard/achievements/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/dashboard/achievements/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/achievements.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "createAchievement",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/achievements.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/achievements/page": "action-browser"
+      },
+      "exportedName": "createAchievement",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/achievements.ts"
+    },
+    "60adcc37b46af0dadaeb82547587dbbdfdaa37f449": {
+      "workers": {
+        "app/dashboard/achievements/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/dashboard/achievements/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/achievements.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "updateAchievement",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/achievements.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/achievements/page": "action-browser"
+      },
+      "exportedName": "updateAchievement",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/achievements.ts"
+    },
+    "408894ec0f55d9d296d65584166adc7e19c91f53c4": {
+      "workers": {
+        "app/dashboard/achievements/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/dashboard/achievements/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/achievements.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "deleteAchievement",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/achievements.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/achievements/page": "action-browser"
+      },
+      "exportedName": "deleteAchievement",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/actions/achievements.ts"
+    }
+  },
+  "edge": {}
+}

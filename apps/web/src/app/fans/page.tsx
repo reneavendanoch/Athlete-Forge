@@ -1,48 +1,105 @@
 "use client";
 
-import { MainNav } from "@/components/layout/main-nav";
-import { SiteFooter } from "@/components/layout/footer";
-import Link from "next/link";
-import { ArrowRight, Users, Heart, Crown } from "lucide-react";
-import { TrendingFeed } from "@/features/fan/components/trending-feed";
+import { useState, useEffect } from "react";
+import { SocialStoriesModal } from "@/features/athlete/components/social-stories-modal";
+import { StoryTray } from "@/components/fan/StoryTray";
+import { ViralFeed } from "@/components/fan/ViralFeed";
+import { getViralFeed, getActiveStories, Post, Story } from "@/features/fan/actions";
 
-export default function FansPage() {
+export default function ViralFeedPage() {
+    const [isStoryOpen, setIsStoryOpen] = useState(false);
+    const [storyOpenIndex, setStoryOpenIndex] = useState(0);
+
+    const [posts, setPosts] = useState<Post[]>([]);
+    const [stories, setStories] = useState<Story[]>([]);
+    const [loading, setLoading] = useState(true);
+
+    // Fetch Data
+    useEffect(() => {
+        async function loadData() {
+            setLoading(true);
+            try {
+                // Parallel fetching
+                const [fetchedPosts, fetchedStories] = await Promise.all([
+                    getViralFeed(),
+                    getActiveStories()
+                ]);
+                setPosts(fetchedPosts);
+                setStories(fetchedStories);
+            } catch (err) {
+                console.error("Failed to load fan hub data", err);
+            } finally {
+                setLoading(false);
+            }
+        }
+        loadData();
+    }, []);
+
+    // Group stories by athlete for the Tray
+    // We need to know which athlete corresponds to which 'global' story index
+    // Map: AthleteID -> Index of their first story in 'stories' array
+    const { trayAthletes, athleteFirstStoryIndex } = (stories || []).reduce<{
+        trayAthletes: { name: string; avatar: string; hasStory: boolean; athleteId: string; mediaUrl: string; mediaType: 'image' | 'video' }[];
+        athleteFirstStoryIndex: Record<string, number>;
+        seenAthletes: Set<string>;
+    }>((acc, story, index) => {
+        const athleteName = story.user.name;
+        const id = story.user.handle;
+
+        if (!acc.seenAthletes.has(id)) {
+            acc.seenAthletes.add(id);
+            acc.trayAthletes.push({
+                name: story.user.name,
+                avatar: story.user.avatar,
+                hasStory: true,
+                athleteId: id,
+                mediaUrl: story.url,
+                mediaType: story.type
+            });
+            acc.athleteFirstStoryIndex[id] = index;
+        }
+        return acc;
+    }, { trayAthletes: [], athleteFirstStoryIndex: {}, seenAthletes: new Set() });
+
+
+    const handleOpenStory = (trayIndex: number) => {
+        const athlete = trayAthletes[trayIndex];
+        const globalIndex = athleteFirstStoryIndex[athlete.athleteId];
+        setStoryOpenIndex(globalIndex);
+        setIsStoryOpen(true);
+    };
+
+    if (loading) {
+        return (
+            <div className="flex items-center justify-center min-h-screen bg-black">
+                <div className="animate-spin rounded-full h-8 w-8 border-t-2 border-pink-500 border-white/10"></div>
+            </div>
+        );
+    }
+
     return (
-        <div className="min-h-screen bg-background">
-            <MainNav />
+        <div className="flex-1 max-w-2xl mx-auto min-h-screen bg-black text-white p-0 pb-20">
+            {/* Header / Top Bar could go here */}
 
-            <div className="container mx-auto px-4 py-8">
-                {/* Header */}
-                <div className="text-center mb-12 animate-in fade-in slide-in-from-bottom-4 duration-700">
-                    <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider mb-6 border border-primary/20">
-                        <Users className="w-3 h-3" />
-                        Fan Hub
-                    </div>
-                    <h1 className="text-4xl md:text-6xl font-black tracking-tight mb-4">
-                        PULSE OF <span className="text-primary">THE GAME</span>
-                    </h1>
-                    <p className="text-lg text-muted-foreground max-w-xl mx-auto">
-                        Don't miss a beat. The latest highlights, drops, and updates from the athletes redefining sport.
-                    </p>
+            <div className="space-y-6 animate-in fade-in duration-500">
+                {stories.length > 0 && (
+                    <StoryTray
+                        athletes={trayAthletes}
+                        onOpenStory={handleOpenStory}
+                    />
+                )}
+
+                <div className="px-0 sm:px-4">
+                    <ViralFeed posts={posts} />
                 </div>
-
-                {/* Feed */}
-                <TrendingFeed />
             </div>
 
-            <SiteFooter />
-        </div>
-    );
-}
-
-function FeatureCard({ title, icon: Icon, description }: { title: string, icon: any, description: string }) {
-    return (
-        <div className="bg-card border p-6 rounded-2xl">
-            <div className="w-12 h-12 bg-purple-100 text-purple-600 rounded-lg flex items-center justify-center mb-4">
-                <Icon className="w-6 h-6" />
-            </div>
-            <h3 className="font-bold text-lg mb-2">{title}</h3>
-            <p className="text-sm text-muted-foreground">{description}</p>
+            <SocialStoriesModal
+                isOpen={isStoryOpen}
+                onClose={() => setIsStoryOpen(false)}
+                stories={stories}
+                initialStoryIndex={storyOpenIndex}
+            />
         </div>
     );
 }

@@ -97,7 +97,8 @@ function LoginPage() {
             }
             router.refresh();
             if (roleType === 'athlete') router.push('/dashboard');
-            if (roleType === 'club' || roleType === 'scout') router.push('/scout/dashboard');
+            if (roleType === 'club') router.push('/club/dashboard');
+            if (roleType === 'scout') router.push('/scout/dashboard');
         } catch (e) {
             console.error(e);
             setIsLoading(false);
@@ -133,14 +134,14 @@ function LoginPage() {
                 className: "absolute inset-0 bg-[url('https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=2000')] bg-cover bg-center opacity-20"
             }, void 0, false, {
                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                lineNumber: 130,
+                lineNumber: 131,
                 columnNumber: 13
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent"
             }, void 0, false, {
                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                lineNumber: 131,
+                lineNumber: 132,
                 columnNumber: 13
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -152,12 +153,12 @@ function LoginPage() {
                             className: "w-12 h-12 text-primary animate-pulse"
                         }, void 0, false, {
                             fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                            lineNumber: 135,
+                            lineNumber: 136,
                             columnNumber: 21
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                        lineNumber: 134,
+                        lineNumber: 135,
                         columnNumber: 17
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -168,7 +169,7 @@ function LoginPage() {
                                 children: "ATHLETE FORGE"
                             }, void 0, false, {
                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                lineNumber: 139,
+                                lineNumber: 140,
                                 columnNumber: 21
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -176,13 +177,13 @@ function LoginPage() {
                                 children: "Select your role to continue"
                             }, void 0, false, {
                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                lineNumber: 140,
+                                lineNumber: 141,
                                 columnNumber: 21
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                        lineNumber: 138,
+                        lineNumber: 139,
                         columnNumber: 17
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -195,7 +196,7 @@ function LoginPage() {
                                 label: "Athlete"
                             }, void 0, false, {
                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                lineNumber: 144,
+                                lineNumber: 145,
                                 columnNumber: 21
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(RoleButton, {
@@ -205,7 +206,7 @@ function LoginPage() {
                                 label: "Scout"
                             }, void 0, false, {
                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                lineNumber: 145,
+                                lineNumber: 146,
                                 columnNumber: 21
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(RoleButton, {
@@ -215,7 +216,7 @@ function LoginPage() {
                                 label: "Club"
                             }, void 0, false, {
                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                lineNumber: 146,
+                                lineNumber: 147,
                                 columnNumber: 21
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(RoleButton, {
@@ -225,7 +226,7 @@ function LoginPage() {
                                 label: "Fan"
                             }, void 0, false, {
                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                lineNumber: 147,
+                                lineNumber: 148,
                                 columnNumber: 21
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(RoleButton, {
@@ -235,7 +236,7 @@ function LoginPage() {
                                 label: "Coach / Staff"
                             }, void 0, false, {
                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                lineNumber: 148,
+                                lineNumber: 149,
                                 columnNumber: 21
                             }, this),
                             showAdmin && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(RoleButton, {
@@ -245,13 +246,13 @@ function LoginPage() {
                                 label: "God Mode"
                             }, void 0, false, {
                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                lineNumber: 152,
+                                lineNumber: 153,
                                 columnNumber: 25
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                        lineNumber: 143,
+                        lineNumber: 144,
                         columnNumber: 17
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -271,7 +272,7 @@ function LoginPage() {
                                                 fill: "#4285F4"
                                             }, void 0, false, {
                                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                                lineNumber: 163,
+                                                lineNumber: 164,
                                                 columnNumber: 29
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
@@ -279,7 +280,7 @@ function LoginPage() {
                                                 fill: "#34A853"
                                             }, void 0, false, {
                                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                                lineNumber: 164,
+                                                lineNumber: 165,
                                                 columnNumber: 29
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
@@ -287,7 +288,7 @@ function LoginPage() {
                                                 fill: "#FBBC05"
                                             }, void 0, false, {
                                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                                lineNumber: 165,
+                                                lineNumber: 166,
                                                 columnNumber: 29
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
@@ -295,20 +296,20 @@ function LoginPage() {
                                                 fill: "#EA4335"
                                             }, void 0, false, {
                                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                                lineNumber: 166,
+                                                lineNumber: 167,
                                                 columnNumber: 29
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                        lineNumber: 162,
+                                        lineNumber: 163,
                                         columnNumber: 25
                                     }, this),
                                     "Continue with Google"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                lineNumber: 157,
+                                lineNumber: 158,
                                 columnNumber: 21
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -323,25 +324,25 @@ function LoginPage() {
                                             d: "M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.791-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
                                         }, void 0, false, {
                                             fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                            lineNumber: 176,
+                                            lineNumber: 177,
                                             columnNumber: 29
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                        lineNumber: 175,
+                                        lineNumber: 176,
                                         columnNumber: 25
                                     }, this),
                                     "Continue with Facebook"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                lineNumber: 170,
+                                lineNumber: 171,
                                 columnNumber: 21
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                        lineNumber: 156,
+                        lineNumber: 157,
                         columnNumber: 17
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -353,12 +354,12 @@ function LoginPage() {
                                     className: "w-full border-t border-white/10"
                                 }, void 0, false, {
                                     fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                    lineNumber: 184,
+                                    lineNumber: 185,
                                     columnNumber: 25
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                lineNumber: 183,
+                                lineNumber: 184,
                                 columnNumber: 21
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -368,18 +369,18 @@ function LoginPage() {
                                     children: "Or continue with email"
                                 }, void 0, false, {
                                     fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                    lineNumber: 187,
+                                    lineNumber: 188,
                                     columnNumber: 25
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                lineNumber: 186,
+                                lineNumber: 187,
                                 columnNumber: 21
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                        lineNumber: 182,
+                        lineNumber: 183,
                         columnNumber: 17
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -392,19 +393,19 @@ function LoginPage() {
                                     className: "w-5 h-5"
                                 }, void 0, false, {
                                     fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                    lineNumber: 196,
+                                    lineNumber: 197,
                                     columnNumber: 25
                                 }, this),
                                 "Enter as Guest (Skip Login)"
                             ]
                         }, void 0, true, {
                             fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                            lineNumber: 192,
+                            lineNumber: 193,
                             columnNumber: 21
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                        lineNumber: 191,
+                        lineNumber: 192,
                         columnNumber: 17
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -419,14 +420,14 @@ function LoginPage() {
                                         className: "w-4 h-4"
                                     }, void 0, false, {
                                         fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                        lineNumber: 207,
+                                        lineNumber: 208,
                                         columnNumber: 25
                                     }, this),
                                     "Athlete (Dev)"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                lineNumber: 202,
+                                lineNumber: 203,
                                 columnNumber: 21
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -438,14 +439,14 @@ function LoginPage() {
                                         className: "w-4 h-4"
                                     }, void 0, false, {
                                         fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                        lineNumber: 215,
+                                        lineNumber: 216,
                                         columnNumber: 25
                                     }, this),
                                     "Scout (Dev)"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                lineNumber: 210,
+                                lineNumber: 211,
                                 columnNumber: 21
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -457,20 +458,20 @@ function LoginPage() {
                                         className: "w-4 h-4"
                                     }, void 0, false, {
                                         fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                        lineNumber: 223,
+                                        lineNumber: 224,
                                         columnNumber: 25
                                     }, this),
                                     "Club (Dev)"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                lineNumber: 218,
+                                lineNumber: 219,
                                 columnNumber: 21
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                        lineNumber: 201,
+                        lineNumber: 202,
                         columnNumber: 17
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
@@ -485,7 +486,7 @@ function LoginPage() {
                                         children: "Email"
                                     }, void 0, false, {
                                         fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                        lineNumber: 230,
+                                        lineNumber: 231,
                                         columnNumber: 25
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -497,13 +498,13 @@ function LoginPage() {
                                         required: true
                                     }, void 0, false, {
                                         fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                        lineNumber: 231,
+                                        lineNumber: 232,
                                         columnNumber: 25
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                lineNumber: 229,
+                                lineNumber: 230,
                                 columnNumber: 21
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -517,7 +518,7 @@ function LoginPage() {
                                                 children: "Password"
                                             }, void 0, false, {
                                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                                lineNumber: 242,
+                                                lineNumber: 243,
                                                 columnNumber: 29
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -526,13 +527,13 @@ function LoginPage() {
                                                 children: "Forgot password?"
                                             }, void 0, false, {
                                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                                lineNumber: 243,
+                                                lineNumber: 244,
                                                 columnNumber: 29
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                        lineNumber: 241,
+                                        lineNumber: 242,
                                         columnNumber: 25
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -543,13 +544,13 @@ function LoginPage() {
                                         required: true
                                     }, void 0, false, {
                                         fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                        lineNumber: 245,
+                                        lineNumber: 246,
                                         columnNumber: 25
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                lineNumber: 240,
+                                lineNumber: 241,
                                 columnNumber: 21
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -559,7 +560,7 @@ function LoginPage() {
                                     className: "w-4 h-4 animate-spin"
                                 }, void 0, false, {
                                     fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                    lineNumber: 258,
+                                    lineNumber: 259,
                                     columnNumber: 38
                                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
                                     children: [
@@ -569,20 +570,20 @@ function LoginPage() {
                                             className: "ml-2 w-4 h-4"
                                         }, void 0, false, {
                                             fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                            lineNumber: 261,
+                                            lineNumber: 262,
                                             columnNumber: 33
                                         }, this)
                                     ]
                                 }, void 0, true)
                             }, void 0, false, {
                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                lineNumber: 254,
+                                lineNumber: 255,
                                 columnNumber: 21
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                        lineNumber: 228,
+                        lineNumber: 229,
                         columnNumber: 17
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -596,13 +597,13 @@ function LoginPage() {
                                 children: "Join AthleteForge"
                             }, void 0, false, {
                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                lineNumber: 269,
+                                lineNumber: 270,
                                 columnNumber: 21
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                        lineNumber: 267,
+                        lineNumber: 268,
                         columnNumber: 17
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -619,25 +620,25 @@ function LoginPage() {
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                                lineNumber: 278,
+                                lineNumber: 279,
                                 columnNumber: 49
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                        lineNumber: 274,
+                        lineNumber: 275,
                         columnNumber: 17
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                lineNumber: 133,
+                lineNumber: 134,
                 columnNumber: 13
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-        lineNumber: 128,
+        lineNumber: 129,
         columnNumber: 9
     }, this);
 }
@@ -657,14 +658,14 @@ function RoleButton({ active, onClick, icon: Icon, label }) {
                 className: (0, __TURBOPACK__imported__module__$5b$project$5d2f2e$gemini$2f$antigravity$2f$playground$2f$athlete$2d$forge$2f$apps$2f$web$2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["cn"])("w-4 h-4", active ? "fill-current" : "")
             }, void 0, false, {
                 fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-                lineNumber: 297,
+                lineNumber: 298,
                 columnNumber: 13
             }, this),
             label
         ]
     }, void 0, true, {
         fileName: "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/login/page.tsx",
-        lineNumber: 287,
+        lineNumber: 288,
         columnNumber: 9
     }, this);
 }

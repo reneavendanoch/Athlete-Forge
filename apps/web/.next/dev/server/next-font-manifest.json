@@ -1,10 +1,6 @@
 {
   "app": {
-    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/admin/dashboard/financials/page": [
-      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
-      "static/media/797e433ab948586e-s.p.dbea232f.woff2"
-    ],
-    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/admin/dashboard/page": [
+    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/_not-found/page": [
       "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
       "static/media/797e433ab948586e-s.p.dbea232f.woff2"
     ],
@@ -12,7 +8,51 @@
       "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
       "static/media/797e433ab948586e-s.p.dbea232f.woff2"
     ],
-    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/fan/dashboard/page": [
+    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/club/dashboard/page": [
+      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "static/media/797e433ab948586e-s.p.dbea232f.woff2"
+    ],
+    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/clubs/page": [
+      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "static/media/797e433ab948586e-s.p.dbea232f.woff2"
+    ],
+    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/dashboard/calendar/page": [
+      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "static/media/797e433ab948586e-s.p.dbea232f.woff2"
+    ],
+    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/dashboard/finances/page": [
+      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "static/media/797e433ab948586e-s.p.dbea232f.woff2"
+    ],
+    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/dashboard/messages/page": [
+      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "static/media/797e433ab948586e-s.p.dbea232f.woff2"
+    ],
+    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/dashboard/page": [
+      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "static/media/797e433ab948586e-s.p.dbea232f.woff2"
+    ],
+    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/dashboard/shop/page": [
+      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "static/media/797e433ab948586e-s.p.dbea232f.woff2"
+    ],
+    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/dashboard/subscriptions/page": [
+      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "static/media/797e433ab948586e-s.p.dbea232f.woff2"
+    ],
+    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/dashboard/training/page": [
+      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "static/media/797e433ab948586e-s.p.dbea232f.woff2"
+    ],
+    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/events/page": [
+      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "static/media/797e433ab948586e-s.p.dbea232f.woff2"
+    ],
+    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/fans/athletes/page": [
+      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "static/media/797e433ab948586e-s.p.dbea232f.woff2"
+    ],
+    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/fans/page": [
       "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
       "static/media/797e433ab948586e-s.p.dbea232f.woff2"
     ],
@@ -20,7 +60,39 @@
       "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
       "static/media/797e433ab948586e-s.p.dbea232f.woff2"
     ],
+    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/media/page": [
+      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "static/media/797e433ab948586e-s.p.dbea232f.woff2"
+    ],
     "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/page": [
+      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "static/media/797e433ab948586e-s.p.dbea232f.woff2"
+    ],
+    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/pricing/page": [
+      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "static/media/797e433ab948586e-s.p.dbea232f.woff2"
+    ],
+    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/scout/dashboard/messages/page": [
+      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "static/media/797e433ab948586e-s.p.dbea232f.woff2"
+    ],
+    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/scout/dashboard/page": [
+      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "static/media/797e433ab948586e-s.p.dbea232f.woff2"
+    ],
+    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/scout/dashboard/portfolio/page": [
+      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "static/media/797e433ab948586e-s.p.dbea232f.woff2"
+    ],
+    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/scout/dashboard/talent/page": [
+      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "static/media/797e433ab948586e-s.p.dbea232f.woff2"
+    ],
+    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/scout/dashboard/targets/page": [
+      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "static/media/797e433ab948586e-s.p.dbea232f.woff2"
+    ],
+    "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/scouts/page": [
       "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
       "static/media/797e433ab948586e-s.p.dbea232f.woff2"
     ]

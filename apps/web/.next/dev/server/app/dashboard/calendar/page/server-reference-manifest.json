@@ -1,0 +1,20 @@
+{
+  "node": {
+    "60e485892c847025e72e8390cf81438dc6263e2f38": {
+      "workers": {
+        "app/dashboard/calendar/page": {
+          "moduleId": "[project]/.gemini/antigravity/playground/athlete-forge/apps/web/.next-internal/server/app/dashboard/calendar/page/actions.js { ACTIONS_MODULE0 => \"[project]/.gemini/antigravity/playground/athlete-forge/apps/web/src/app/dashboard/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "addEvent",
+          "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/dashboard/actions.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/calendar/page": "action-browser"
+      },
+      "exportedName": "addEvent",
+      "filename": ".gemini/antigravity/playground/athlete-forge/apps/web/src/app/dashboard/actions.ts"
+    }
+  },
+  "edge": {}
+}

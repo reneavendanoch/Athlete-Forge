@@ -88,3 +88,15 @@
     @apply bg-background text-foreground antialiased;
   }
 }
+
+@utility bg-size-200 {
+  background-size: 200% 200%;
+}
+
+@utility bg-pos-0 {
+  background-position: 0% 0%;
+}
+
+@utility bg-pos-100 {
+  background-position: 100% 100%;
+}
